@@ -1,0 +1,7 @@
+
+% https://lab.dessimoz.org/blog/2020/02/24/bibliography-with-links-to-pubmed
+
+\DeclareDatamodelFields[type = field, datatype = literal]{
+  pmid,
+  pmc,
+}
